@@ -1,0 +1,10 @@
+gallina
+perro
+elefante
+gatos
+pajaros
+toro
+vaca
+burro
+caballo
+rata
